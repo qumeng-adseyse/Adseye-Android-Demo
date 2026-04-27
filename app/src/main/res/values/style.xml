@@ -1,0 +1,49 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+
+    <declare-styleable name="myapp">
+
+        <attr name="radius" format="string"></attr>
+        <attr name="topLeftRadius"  format="dimension"></attr>
+        <attr name="topRightRadius" format="dimension"></attr>
+        <attr name="bottomLeftRadius" format="dimension"></attr>
+        <attr name="bottomRightRadius" format="dimension"> </attr>
+        <attr name="strokeWidth" format="dimension"></attr>
+        <attr name="strokeColor" format="color"></attr>
+        <attr name="clickType" format="string"></attr>
+        <attr name="randomRange" format="string"></attr>
+
+    </declare-styleable>
+
+    <style name="TranslucentTheme" parent="AppTheme">
+    </style>
+
+    <style name="CustomButtonStyle">
+        <item name="android:background">@drawable/background_button</item> <!-- 蓝色背景 -->
+        <item name="android:textColor">#FFFFFF</item>   <!-- 白色文字 -->
+        <item name="android:textStyle">bold</item>       <!-- 加粗文字 -->
+        <item name="android:layout_width">match_parent</item> <!-- 使按钮宽度充满父容器 -->
+        <item name="android:layout_height">wrap_content</item> <!-- 高度自适应内容 -->
+    </style>
+
+    <style name="AppTheme.NoTitleBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- 隐藏标题栏 -->
+        <item name="windowNoTitle">true</item>
+        <!-- 隐藏系统状态栏和导航栏 (旧版全屏标志) -->
+        <item name="android:windowFullscreen">true</item>
+        <!-- 确保不要沉浸到底部导航栏下面去，或者让系统自动处理 -->
+        <item name="android:windowDrawsSystemBarBackgrounds">false</item>
+    </style>
+
+</resources>

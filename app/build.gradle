@@ -1,0 +1,142 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.adseye.ad.demo'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.adseye.ad.demo"
+        minSdk 26
+        ndk {abiFilters  'armeabi-v7a','arm64-v8a'}
+        //noinspection EditedTargetSdkVersion
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+        multiDexEnabled true
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables {
+            useSupportLibrary true
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.0.0'
+    implementation 'com.google.android.material:material:1.1.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    testImplementation 'junit:junit:4.+'
+    implementation 'androidx.multidex:multidex:2.0.0'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.1.0'
+    implementation "com.alibaba:fastjson:1.2.10"
+    implementation 'androidx.preference:preference:1.1.1'
+    implementation 'com.squareup.okhttp3:okhttp:4.11.0'
+
+    api(name: 'Adseye-noplugin-1.047.10.442', ext: 'aar')
+
+    // Applovin
+    implementation 'com.applovin:applovin-sdk:13.5.1'
+    // Admob
+    implementation 'com.google.android.gms:play-services-ads:24.9.0'
+    // Meta
+    implementation 'com.facebook.android:audience-network-sdk:6.21.0'
+    // Pangle
+    implementation 'com.pangle.global:pag-sdk:7.8.5.9'
+    // UnityAds
+    implementation 'com.unity3d.ads:unity-ads:4.16.6'
+    // Mintegral
+    implementation 'com.mbridge.msdk.oversea:mbridge_android_sdk:17.0.61'
+    // Liftoff
+    implementation 'com.vungle:vungle-ads:7.6.1'
+    // Yandex
+    implementation 'com.yandex.android:mobileads:7.18.1'
+    // Bigo
+    implementation 'com.bigossp:bigo-ads:5.7.0'
+    // Bidmachine
+    implementation 'io.bidmachine:ads:3.5.0'
+
+
+    // Admob
+    implementation 'com.applovin.mediation:google-adapter:24.9.0.0'
+    // Meta
+    implementation 'com.applovin.mediation:facebook-adapter:6.21.0.0'
+    // Pangle
+    implementation 'com.applovin.mediation:bytedance-adapter:7.8.5.9.0'
+    // UnityAds
+    implementation 'com.applovin.mediation:unityads-adapter:4.16.6.0'
+    // Mintegral
+    implementation 'com.applovin.mediation:mintegral-adapter:17.0.61.0'
+    // Liftoff
+    implementation 'com.applovin.mediation:vungle-adapter:7.6.1.0'
+    // Yandex
+    implementation 'com.applovin.mediation:yandex-adapter:7.18.1.0'
+    // Bigo
+    implementation 'com.applovin.mediation:bigoads-adapter:5.7.0.0'
+    // Bidmachine
+    implementation 'com.applovin.mediation:bidmachine-adapter:3.5.0.0'
+
+
+    //Anythink (Necessary)
+    api "com.anythink.sdk:core-tpn:6.5.52.2"
+    api "com.anythink.sdk:adapter-tpn-sdm:6.5.56.1.1"
+    api "com.smartdigimkttech.sdk:smartdigimkttech-sdk:6.5.56"
+
+    //Androidx (Necessary)
+    api "androidx.appcompat:appcompat:1.6.1"
+    api "androidx.browser:browser:1.4.0"
+
+    //Vungle
+    api "com.anythink.sdk:adapter-tpn-vungle:7.6.1.1.1"
+    api "com.google.android.gms:play-services-basement:18.1.0"
+    api "com.google.android.gms:play-services-ads-identifier:18.2.0"
+
+    //UnityAds
+    api "com.anythink.sdk:adapter-tpn-unityads:4.16.1.1.0"
+
+    //Bigo
+    api "com.anythink.sdk:adapter-tpn-bigo:5.7.0.1.0"
+
+    //Pangle
+    api "com.anythink.sdk:adapter-tpn-pangle:7.8.5.9.1.0"
+
+    //Facebook
+    api "com.anythink.sdk:adapter-tpn-facebook:6.21.0.1.1"
+    api "androidx.annotation:annotation:1.0.0"
+
+    //Admob
+    api "com.anythink.sdk:adapter-tpn-admob:24.9.0.1.0"
+
+    //AppLovin
+    api "com.anythink.sdk:adapter-tpn-applovin:13.5.1.1.0"
+
+    //Mintegral
+    api "com.anythink.sdk:adapter-tpn-mintegral:17.0.61.1.0"
+    api "androidx.recyclerview:recyclerview:1.1.0"
+
+    //Yandex
+    api "com.anythink.sdk:adapter-tpn-yandex:7.15.1.1.0"
+
+    //Bidmachine
+    api "com.anythink.sdk:adapter-tpn-bidmachine:3.5.1.1.2"
+
+}
